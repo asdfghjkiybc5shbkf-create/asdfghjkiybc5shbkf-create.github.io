@@ -707,6 +707,61 @@ button,.button,.icon-button,.app-icon,.widget-toggle,.extra-app{ -webkit-tap-hig
 @media(prefers-reduced-motion:reduce){.ui-icon,.launcher-svg{transition:none!important}}
 </style>
 
+
+<style id="smart-box-desktop-refine-v222">
+/* Version 2.22: bring the full desktop workspace to standard laptop widths. */
+@media (min-width:900px) and (max-width:1199px) and (pointer:fine){
+  html,body{min-height:100%;overflow-x:hidden}
+  body{background:
+    radial-gradient(ellipse at 10% 8%,color-mix(in srgb,var(--purple) 14%,transparent),transparent 36%),
+    radial-gradient(ellipse at 92% 84%,color-mix(in srgb,var(--blue) 12%,transparent),transparent 40%),
+    var(--bg)!important;background-attachment:fixed!important}
+  .app-container{
+    width:100%!important;max-width:none!important;min-height:100dvh!important;
+    margin:0 auto!important;padding:24px clamp(28px,4vw,56px) 112px!important;
+    border:0!important;border-radius:0!important;box-shadow:none!important;
+    background:transparent!important;overflow:visible!important
+  }
+  header.statusbar{
+    max-width:1320px;margin:0 auto 24px;padding:12px 8px 20px;
+    border-bottom:1px solid var(--line);gap:16px
+  }
+  .statusbar .brand{font-size:clamp(22px,2vw,28px)}
+  .statusbar .icon-button{width:44px;height:44px;border-radius:14px}
+  .island-wrap{margin:0 auto 24px;top:0}
+  main.home{
+    max-width:1320px;margin:0 auto!important;
+    display:grid!important;
+    grid-template-columns:minmax(0,1.45fr) minmax(290px,.8fr)!important;
+    grid-template-areas:"hero hero" "widgets apps"!important;
+    align-items:start;gap:22px 26px
+  }
+  .home-hello{grid-area:hero;padding:26px 30px;text-align:right;min-height:120px;border-radius:24px}
+  .home-hello h1{font-size:clamp(30px,3vw,42px)}
+  .home-widgets{grid-area:widgets;align-self:stretch;padding:20px;border-radius:24px}
+  .widget-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:11px}
+  .widget-box{min-height:108px;padding:15px}
+  .app-grid{
+    grid-area:apps;align-self:start;
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:18px 10px;padding:20px;
+    border:1px solid var(--line);border-radius:24px;
+    background:color-mix(in srgb,var(--panel) 70%,transparent);
+    box-shadow:0 18px 48px rgba(0,0,0,.12)
+  }
+  .app-tile{min-height:102px;justify-content:center;font-size:12px}
+  .app-icon{width:66px;height:66px;border-radius:20px}
+  footer.wrap{max-width:1320px;margin:28px auto 0;padding-top:18px;border-top:1px solid var(--line)}
+  .desktop-dock{bottom:18px!important;gap:10px!important;padding:9px 13px!important}
+  .desktop-dock button{width:46px!important;height:46px!important;border-radius:14px!important}
+  .app-window,.app-window:not([hidden]){
+    width:min(900px,calc(100vw - 64px))!important;
+    height:min(740px,calc(100dvh - 100px))!important;
+    max-width:calc(100vw - 64px)!important;max-height:calc(100dvh - 100px)!important;
+    min-width:0!important;min-height:300px!important
+  }
+}
+</style>
 </head>  
 <body>  
 <div class="app-container">  
@@ -867,7 +922,7 @@ button,.button,.icon-button,.app-icon,.widget-toggle,.extra-app{ -webkit-tap-hig
    <input id="fontSizeControl" type="range" min="85" max="125" step="5" value="100">
    <label for="fontFamilyControl">نوع فونت</label>
    <select id="fontFamilyControl" class="model-select"><option value="Vazirmatn">وزیرمتن</option><option value="Tahoma">Tahoma</option><option value="Arial">Arial</option><option value="system-ui">System UI</option></select>
-   <div class="updates-box" id="releaseNotes"><b>آخرین به‌روزرسانی‌ها</b><ul><li>نسخه ۲.۲۱: افزودن مرکز کنترل برای نمایش و پنهان‌کردن ویجت‌ها و برنامه‌ها، مرتب‌سازی آیکون‌های دسکتاپ و ذخیره چیدمان در مرورگر</li><li>Version 2.21: Added Control Center to show or hide widgets and apps, reorder desktop icons, and persist the layout in the browser</li><li>رفع عملکرد انتخاب پالت روشن؛ با انتخاب هر پالت، حالت روشن خودکار فعال و رنگ‌ها فوراً اعمال می‌شوند</li><li>Fixed light palette selection; choosing a palette now automatically enables light mode and applies it immediately</li><li>افزودن ۶ پالت روشن مستقل از تم‌های تاریک؛ انتخاب پالت روشن ذخیره می‌شود و با تغییر حالت تاریک/روشن تداخلی ندارد</li><li>Added six light palettes, kept fully separate from dark themes, with persistent selection across light/dark mode changes</li><li>بازطراحی آیکون‌های سربرگ و نوار دسکتاپ با SVGهای یکدست و بهبود ظاهر آیکون‌های برنامه‌ها</li><li>Redesigned header and desktop dock icons with a consistent SVG icon set and refined app icons</li><li>اصلاح نام نمایشی در عنوان تنظیمات و استودیوی تم؛ MYSPACE با جعبه هوشمند جایگزین شد</li><li>Updated the Settings title and Theme Studio label to use Smart Box instead of MYSPACE</li><li>اصلاح پیام آغازین چت؛ نام قدیمی MYSPACE با جعبه هوشمند جایگزین شد</li><li>Fixed the AI chat welcome message to use Smart Box instead of the old MYSPACE name</li><li>گسترش ترجمه انگلیسی برای داشبورد، ورود، چت هوش مصنوعی، آب‌وهوا، یادداشت‌ها، تقویم و پیام‌های سیستمی</li><li>Expanded English localization across the dashboard, sign-in flow, AI chat, weather, notes, calendar, and system messages</li><li>یکدست‌سازی نام انگلیسی برند به Smart Box و دستیار به Smart Box AI</li><li>Standardized the English brand name as Smart Box and the assistant as Smart Box AI</li><li>تغییر نام برند نمایشی MYSPACE به جعبه هوشمند و نمایش نام بخش هوش مصنوعی به صورت AI در زبان انگلیسی</li><li>Renamed the visible MYSPACE brand to Smart Box and changed the AI section label to AI in English</li><li>تکمیل تغییر نام دستیار گفتگو به هوش مصنوعی MYSPACE در پیام آغازین، برنامه‌ها و متن‌های رابط کاربری</li><li>Completed the MYSPACE AI assistant name update across the greeting, app launcher, and interface text</li><li>رفع تداخل تگ‌های اسکریپت که باعث ازکارافتادن دکمه‌ها و داینامیک آیلند شده بود</li><li>رفع مشکل دامنه دسترسی توابع کمکی و فعال‌سازی دوباره دکمه خاموش/روشن افکت‌ها</li><li>Fixed nested script tags that disabled buttons and Dynamic Island interactions</li><li>Fixed helper-scope access and restored the effects toggle</li><li>تغییر ورود ایمیلی از کد عددی به لینک امن Magic Link</li><li>Switched email sign-in from numeric OTP to secure Magic Link</li><li>اتصال احراز هویت Supabase با کد یک‌بارمصرف ایمیل و Google OAuth، همراه با نشست پایدار</li><li>Supabase authentication using email OTP and Google OAuth with persistent sessions</li><li>بهینه‌سازی چیدمان موبایل و نمایش تمام‌صفحه برنامه‌ها</li><li>نمایش واضح‌تر دکمه‌های بازگشت در سربرگ همه برنامه‌ها</li><li>جلوگیری از بازماندن و روی‌هم‌افتادن چند برنامه</li><li>افزودن دکمه بازگشت واضح به هوش مصنوعی</li><li>بهبود ترجمه انگلیسی بخش‌ها و پیام‌های پویا</li><li>نمایش فهرست تغییرات نسخه در همین قسمت</li><li>۸ تم قابل انتخاب و تنظیم اندازه و نوع فونت</li><li>ذخیره تنظیمات و انتخاب زبان در مرورگر</li><li>افزودن مرکز هوش مصنوعی با لینک رسمی سرویس‌ها و اتصال داخلی Gemini</li><li>افزودن مرکز پشتیبان‌گیری و نمایش شفاف وضعیت Cloud</li><li>افزودن نوار برنامه‌ها و چیدمان پنجره‌ای دسکتاپ در کنار نمایش تمام‌صفحه موبایل</li><li>بهبود نمایش نوار برنامه‌ها و عملکرد میانبرهای دسکتاپ</li><li>بازطراحی آیکون برنامه‌ها با نمادهای خطی مدرن و ظاهر لانچر اندروید</li><li>هماهنگ‌سازی ظاهر کنترل‌ها و بهبود اندازه لمس در موبایل</li><li>حذف DeepSeek و جست‌وجوی وب و بازگرداندن ظاهر سادهٔ چت</li><li>هماهنگ‌سازی پس‌زمینه پنجره‌های هوش مصنوعی با تم روشن و تاریک</li><li>تغییر نام هوش مصنوعی به هوش مصنوعی و اتصال دسترسی چت به نشست Supabase</li><li>نمایش نام پروفایل از ایمیل حساب و حذف میانبرهای مرکز هوش مصنوعی، فضای ابری و فروشگاه</li><li>تغییر نام فضای شخصی به جعبه هوشمند</li><li>Renamed chat to AI, connected chat access to the Supabase session, derived profile name from email, removed AI Hub/Cloud/Store shortcuts, and renamed Personal Space to Smart Box</li></ul><li>نسخه ۲.۱۹: اصلاح و یکدست‌سازی آیکون‌های تنظیمات و آب‌وهوا</li><li>نسخه ۲.۲۰: طراحی مستقل دسکتاپ با داشبورد چندستونه، پنجره‌های قابل جابه‌جایی و تغییر اندازه؛ چیدمان موبایل حفظ شد</li><li>Version 2.19: Refined and unified Settings and Weather icons</li><li>Version 2.20: Added a dedicated desktop workspace with a multi-column dashboard and movable, resizable app windows while preserving the mobile layout</li><small>نسخه ۲.۲۰ — طراحی مستقل دسکتاپ و حفظ تجربه موبایل</small></div>
+   <div class="updates-box" id="releaseNotes"><b>آخرین به‌روزرسانی‌ها</b><ul><li>نسخه ۲.۲۲: یکپارچه‌سازی تجربه دسکتاپ برای لپ‌تاپ‌ها؛ چیدمان مستقل دسکتاپ، پنل ویجت‌ها، شبکه برنامه‌ها و نوار برنامه‌ها از عرض ۹۰۰ پیکسل فعال می‌شوند</li><li>نسخه ۲.۲۱: افزودن مرکز کنترل برای نمایش و پنهان‌کردن ویجت‌ها و برنامه‌ها، مرتب‌سازی آیکون‌های دسکتاپ و ذخیره چیدمان در مرورگر</li><li>Version 2.22: Unified the desktop experience on laptops, enabling the independent desktop layout, widget panel, app grid, and desktop dock from 900px wide screens</li><li>Version 2.21: Added Control Center to show or hide widgets and apps, reorder desktop icons, and persist the layout in the browser</li><li>رفع عملکرد انتخاب پالت روشن؛ با انتخاب هر پالت، حالت روشن خودکار فعال و رنگ‌ها فوراً اعمال می‌شوند</li><li>Fixed light palette selection; choosing a palette now automatically enables light mode and applies it immediately</li><li>افزودن ۶ پالت روشن مستقل از تم‌های تاریک؛ انتخاب پالت روشن ذخیره می‌شود و با تغییر حالت تاریک/روشن تداخلی ندارد</li><li>Added six light palettes, kept fully separate from dark themes, with persistent selection across light/dark mode changes</li><li>بازطراحی آیکون‌های سربرگ و نوار دسکتاپ با SVGهای یکدست و بهبود ظاهر آیکون‌های برنامه‌ها</li><li>Redesigned header and desktop dock icons with a consistent SVG icon set and refined app icons</li><li>اصلاح نام نمایشی در عنوان تنظیمات و استودیوی تم؛ MYSPACE با جعبه هوشمند جایگزین شد</li><li>Updated the Settings title and Theme Studio label to use Smart Box instead of MYSPACE</li><li>اصلاح پیام آغازین چت؛ نام قدیمی MYSPACE با جعبه هوشمند جایگزین شد</li><li>Fixed the AI chat welcome message to use Smart Box instead of the old MYSPACE name</li><li>گسترش ترجمه انگلیسی برای داشبورد، ورود، چت هوش مصنوعی، آب‌وهوا، یادداشت‌ها، تقویم و پیام‌های سیستمی</li><li>Expanded English localization across the dashboard, sign-in flow, AI chat, weather, notes, calendar, and system messages</li><li>یکدست‌سازی نام انگلیسی برند به Smart Box و دستیار به Smart Box AI</li><li>Standardized the English brand name as Smart Box and the assistant as Smart Box AI</li><li>تغییر نام برند نمایشی MYSPACE به جعبه هوشمند و نمایش نام بخش هوش مصنوعی به صورت AI در زبان انگلیسی</li><li>Renamed the visible MYSPACE brand to Smart Box and changed the AI section label to AI in English</li><li>تکمیل تغییر نام دستیار گفتگو به هوش مصنوعی MYSPACE در پیام آغازین، برنامه‌ها و متن‌های رابط کاربری</li><li>Completed the MYSPACE AI assistant name update across the greeting, app launcher, and interface text</li><li>رفع تداخل تگ‌های اسکریپت که باعث ازکارافتادن دکمه‌ها و داینامیک آیلند شده بود</li><li>رفع مشکل دامنه دسترسی توابع کمکی و فعال‌سازی دوباره دکمه خاموش/روشن افکت‌ها</li><li>Fixed nested script tags that disabled buttons and Dynamic Island interactions</li><li>Fixed helper-scope access and restored the effects toggle</li><li>تغییر ورود ایمیلی از کد عددی به لینک امن Magic Link</li><li>Switched email sign-in from numeric OTP to secure Magic Link</li><li>اتصال احراز هویت Supabase با کد یک‌بارمصرف ایمیل و Google OAuth، همراه با نشست پایدار</li><li>Supabase authentication using email OTP and Google OAuth with persistent sessions</li><li>بهینه‌سازی چیدمان موبایل و نمایش تمام‌صفحه برنامه‌ها</li><li>نمایش واضح‌تر دکمه‌های بازگشت در سربرگ همه برنامه‌ها</li><li>جلوگیری از بازماندن و روی‌هم‌افتادن چند برنامه</li><li>افزودن دکمه بازگشت واضح به هوش مصنوعی</li><li>بهبود ترجمه انگلیسی بخش‌ها و پیام‌های پویا</li><li>نمایش فهرست تغییرات نسخه در همین قسمت</li><li>۸ تم قابل انتخاب و تنظیم اندازه و نوع فونت</li><li>ذخیره تنظیمات و انتخاب زبان در مرورگر</li><li>افزودن مرکز هوش مصنوعی با لینک رسمی سرویس‌ها و اتصال داخلی Gemini</li><li>افزودن مرکز پشتیبان‌گیری و نمایش شفاف وضعیت Cloud</li><li>افزودن نوار برنامه‌ها و چیدمان پنجره‌ای دسکتاپ در کنار نمایش تمام‌صفحه موبایل</li><li>بهبود نمایش نوار برنامه‌ها و عملکرد میانبرهای دسکتاپ</li><li>بازطراحی آیکون برنامه‌ها با نمادهای خطی مدرن و ظاهر لانچر اندروید</li><li>هماهنگ‌سازی ظاهر کنترل‌ها و بهبود اندازه لمس در موبایل</li><li>حذف DeepSeek و جست‌وجوی وب و بازگرداندن ظاهر سادهٔ چت</li><li>هماهنگ‌سازی پس‌زمینه پنجره‌های هوش مصنوعی با تم روشن و تاریک</li><li>تغییر نام هوش مصنوعی به هوش مصنوعی و اتصال دسترسی چت به نشست Supabase</li><li>نمایش نام پروفایل از ایمیل حساب و حذف میانبرهای مرکز هوش مصنوعی، فضای ابری و فروشگاه</li><li>تغییر نام فضای شخصی به جعبه هوشمند</li><li>Renamed chat to AI, connected chat access to the Supabase session, derived profile name from email, removed AI Hub/Cloud/Store shortcuts, and renamed Personal Space to Smart Box</li></ul><li>نسخه ۲.۱۹: اصلاح و یکدست‌سازی آیکون‌های تنظیمات و آب‌وهوا</li><li>نسخه ۲.۲۰: طراحی مستقل دسکتاپ با داشبورد چندستونه، پنجره‌های قابل جابه‌جایی و تغییر اندازه؛ چیدمان موبایل حفظ شد</li><li>Version 2.19: Refined and unified Settings and Weather icons</li><li>Version 2.20: Added a dedicated desktop workspace with a multi-column dashboard and movable, resizable app windows while preserving the mobile layout</li><small>نسخه ۲.۲۰ — طراحی مستقل دسکتاپ و حفظ تجربه موبایل</small></div>
   </div>
   <div id="settingsStatus" class="status" role="status" aria-live="polite"></div>
  </section>
