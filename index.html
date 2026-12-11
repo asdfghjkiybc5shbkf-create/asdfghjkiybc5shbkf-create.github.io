@@ -767,7 +767,6 @@ button,.button,.icon-button,.app-icon,.widget-toggle,.extra-app{ -webkit-tap-hig
 <div class="app-container">  
   <header class="wrap statusbar">
     <div class="sb-left">
-      <button id="menuButton" class="icon-button" type="button" aria-label="داشبورد" title="داشبورد"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></button>
       <button id="themeToggle" class="icon-button" type="button" aria-label="تغییر تم روشن و تاریک" title="تم"><svg class="ui-icon theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.8 8.8 0 1 0 20.5 14.2Z"/></svg></button>
       <button id="settingsOpen" class="icon-button" type="button" aria-label="تنظیمات شخصی‌سازی" title="تنظیمات"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.25a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5Z"/><path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l1.45-1.12-1.5-2.6-1.75.7a7.7 7.7 0 0 0-2.6-1.5L14.7 4h-3.4l-.3 1.98a7.7 7.7 0 0 0-2.6 1.5l-1.75-.7-1.5 2.6L6.6 10.5a7.7 7.7 0 0 0 0 3l-1.45 1.12 1.5 2.6 1.75-.7a7.7 7.7 0 0 0 2.6 1.5L11.3 20h3.4l.3-1.98a7.7 7.7 0 0 0 2.6-1.5l1.75.7 1.5-2.6L19.4 13.5Z"/></svg></button>
     </div>
@@ -922,73 +921,11 @@ button,.button,.icon-button,.app-icon,.widget-toggle,.extra-app{ -webkit-tap-hig
    <input id="fontSizeControl" type="range" min="85" max="125" step="5" value="100">
    <label for="fontFamilyControl">نوع فونت</label>
    <select id="fontFamilyControl" class="model-select"><option value="Vazirmatn">وزیرمتن</option><option value="Tahoma">Tahoma</option><option value="Arial">Arial</option><option value="system-ui">System UI</option></select>
-   <div class="updates-box" id="releaseNotes"><b>آخرین به‌روزرسانی‌ها</b><ul><li>نسخه ۲.۲۲: یکپارچه‌سازی تجربه دسکتاپ برای لپ‌تاپ‌ها؛ چیدمان مستقل دسکتاپ، پنل ویجت‌ها، شبکه برنامه‌ها و نوار برنامه‌ها از عرض ۹۰۰ پیکسل فعال می‌شوند</li><li>نسخه ۲.۲۱: افزودن مرکز کنترل برای نمایش و پنهان‌کردن ویجت‌ها و برنامه‌ها، مرتب‌سازی آیکون‌های دسکتاپ و ذخیره چیدمان در مرورگر</li><li>Version 2.22: Unified the desktop experience on laptops, enabling the independent desktop layout, widget panel, app grid, and desktop dock from 900px wide screens</li><li>Version 2.21: Added Control Center to show or hide widgets and apps, reorder desktop icons, and persist the layout in the browser</li><li>رفع عملکرد انتخاب پالت روشن؛ با انتخاب هر پالت، حالت روشن خودکار فعال و رنگ‌ها فوراً اعمال می‌شوند</li><li>Fixed light palette selection; choosing a palette now automatically enables light mode and applies it immediately</li><li>افزودن ۶ پالت روشن مستقل از تم‌های تاریک؛ انتخاب پالت روشن ذخیره می‌شود و با تغییر حالت تاریک/روشن تداخلی ندارد</li><li>Added six light palettes, kept fully separate from dark themes, with persistent selection across light/dark mode changes</li><li>بازطراحی آیکون‌های سربرگ و نوار دسکتاپ با SVGهای یکدست و بهبود ظاهر آیکون‌های برنامه‌ها</li><li>Redesigned header and desktop dock icons with a consistent SVG icon set and refined app icons</li><li>اصلاح نام نمایشی در عنوان تنظیمات و استودیوی تم؛ MYSPACE با جعبه هوشمند جایگزین شد</li><li>Updated the Settings title and Theme Studio label to use Smart Box instead of MYSPACE</li><li>اصلاح پیام آغازین چت؛ نام قدیمی MYSPACE با جعبه هوشمند جایگزین شد</li><li>Fixed the AI chat welcome message to use Smart Box instead of the old MYSPACE name</li><li>گسترش ترجمه انگلیسی برای داشبورد، ورود، چت هوش مصنوعی، آب‌وهوا، یادداشت‌ها، تقویم و پیام‌های سیستمی</li><li>Expanded English localization across the dashboard, sign-in flow, AI chat, weather, notes, calendar, and system messages</li><li>یکدست‌سازی نام انگلیسی برند به Smart Box و دستیار به Smart Box AI</li><li>Standardized the English brand name as Smart Box and the assistant as Smart Box AI</li><li>تغییر نام برند نمایشی MYSPACE به جعبه هوشمند و نمایش نام بخش هوش مصنوعی به صورت AI در زبان انگلیسی</li><li>Renamed the visible MYSPACE brand to Smart Box and changed the AI section label to AI in English</li><li>تکمیل تغییر نام دستیار گفتگو به هوش مصنوعی MYSPACE در پیام آغازین، برنامه‌ها و متن‌های رابط کاربری</li><li>Completed the MYSPACE AI assistant name update across the greeting, app launcher, and interface text</li><li>رفع تداخل تگ‌های اسکریپت که باعث ازکارافتادن دکمه‌ها و داینامیک آیلند شده بود</li><li>رفع مشکل دامنه دسترسی توابع کمکی و فعال‌سازی دوباره دکمه خاموش/روشن افکت‌ها</li><li>Fixed nested script tags that disabled buttons and Dynamic Island interactions</li><li>Fixed helper-scope access and restored the effects toggle</li><li>تغییر ورود ایمیلی از کد عددی به لینک امن Magic Link</li><li>Switched email sign-in from numeric OTP to secure Magic Link</li><li>اتصال احراز هویت Supabase با کد یک‌بارمصرف ایمیل و Google OAuth، همراه با نشست پایدار</li><li>Supabase authentication using email OTP and Google OAuth with persistent sessions</li><li>بهینه‌سازی چیدمان موبایل و نمایش تمام‌صفحه برنامه‌ها</li><li>نمایش واضح‌تر دکمه‌های بازگشت در سربرگ همه برنامه‌ها</li><li>جلوگیری از بازماندن و روی‌هم‌افتادن چند برنامه</li><li>افزودن دکمه بازگشت واضح به هوش مصنوعی</li><li>بهبود ترجمه انگلیسی بخش‌ها و پیام‌های پویا</li><li>نمایش فهرست تغییرات نسخه در همین قسمت</li><li>۸ تم قابل انتخاب و تنظیم اندازه و نوع فونت</li><li>ذخیره تنظیمات و انتخاب زبان در مرورگر</li><li>افزودن مرکز هوش مصنوعی با لینک رسمی سرویس‌ها و اتصال داخلی Gemini</li><li>افزودن مرکز پشتیبان‌گیری و نمایش شفاف وضعیت Cloud</li><li>افزودن نوار برنامه‌ها و چیدمان پنجره‌ای دسکتاپ در کنار نمایش تمام‌صفحه موبایل</li><li>بهبود نمایش نوار برنامه‌ها و عملکرد میانبرهای دسکتاپ</li><li>بازطراحی آیکون برنامه‌ها با نمادهای خطی مدرن و ظاهر لانچر اندروید</li><li>هماهنگ‌سازی ظاهر کنترل‌ها و بهبود اندازه لمس در موبایل</li><li>حذف DeepSeek و جست‌وجوی وب و بازگرداندن ظاهر سادهٔ چت</li><li>هماهنگ‌سازی پس‌زمینه پنجره‌های هوش مصنوعی با تم روشن و تاریک</li><li>تغییر نام هوش مصنوعی به هوش مصنوعی و اتصال دسترسی چت به نشست Supabase</li><li>نمایش نام پروفایل از ایمیل حساب و حذف میانبرهای مرکز هوش مصنوعی، فضای ابری و فروشگاه</li><li>تغییر نام فضای شخصی به جعبه هوشمند</li><li>Renamed chat to AI, connected chat access to the Supabase session, derived profile name from email, removed AI Hub/Cloud/Store shortcuts, and renamed Personal Space to Smart Box</li></ul><li>نسخه ۲.۱۹: اصلاح و یکدست‌سازی آیکون‌های تنظیمات و آب‌وهوا</li><li>نسخه ۲.۲۰: طراحی مستقل دسکتاپ با داشبورد چندستونه، پنجره‌های قابل جابه‌جایی و تغییر اندازه؛ چیدمان موبایل حفظ شد</li><li>Version 2.19: Refined and unified Settings and Weather icons</li><li>Version 2.20: Added a dedicated desktop workspace with a multi-column dashboard and movable, resizable app windows while preserving the mobile layout</li><small>نسخه ۲.۲۰ — طراحی مستقل دسکتاپ و حفظ تجربه موبایل</small></div>
+   <div class="updates-box" id="releaseNotes"><b>آخرین به‌روزرسانی‌ها</b><ul><li>نسخه ۲.۲۳: حذف کامل ورود، ساخت حساب و اتصال احراز هویت؛ دسترسی آزاد به برنامه‌ها و استفاده بدون حساب با ذخیره‌سازی محلی</li><li>Version 2.23: Removed sign-in, account creation, and authentication; apps are accessible without an account with local-only storage</li><li>نسخه ۲.۲۲: یکپارچه‌سازی تجربه دسکتاپ برای لپ‌تاپ‌ها؛ چیدمان مستقل دسکتاپ، پنل ویجت‌ها، شبکه برنامه‌ها و نوار برنامه‌ها از عرض ۹۰۰ پیکسل فعال می‌شوند</li><li>نسخه ۲.۲۱: افزودن مرکز کنترل برای نمایش و پنهان‌کردن ویجت‌ها و برنامه‌ها، مرتب‌سازی آیکون‌های دسکتاپ و ذخیره چیدمان در مرورگر</li><li>Version 2.22: Unified the desktop experience on laptops, enabling the independent desktop layout, widget panel, app grid, and desktop dock from 900px wide screens</li><li>Version 2.21: Added Control Center to show or hide widgets and apps, reorder desktop icons, and persist the layout in the browser</li><li>رفع عملکرد انتخاب پالت روشن؛ با انتخاب هر پالت، حالت روشن خودکار فعال و رنگ‌ها فوراً اعمال می‌شوند</li><li>Fixed light palette selection; choosing a palette now automatically enables light mode and applies it immediately</li><li>افزودن ۶ پالت روشن مستقل از تم‌های تاریک؛ انتخاب پالت روشن ذخیره می‌شود و با تغییر حالت تاریک/روشن تداخلی ندارد</li><li>Added six light palettes, kept fully separate from dark themes, with persistent selection across light/dark mode changes</li><li>بازطراحی آیکون‌های سربرگ و نوار دسکتاپ با SVGهای یکدست و بهبود ظاهر آیکون‌های برنامه‌ها</li><li>Redesigned header and desktop dock icons with a consistent SVG icon set and refined app icons</li><li>اصلاح نام نمایشی در عنوان تنظیمات و استودیوی تم؛ MYSPACE با جعبه هوشمند جایگزین شد</li><li>Updated the Settings title and Theme Studio label to use Smart Box instead of MYSPACE</li><li>اصلاح پیام آغازین چت؛ نام قدیمی MYSPACE با جعبه هوشمند جایگزین شد</li><li>Fixed the AI chat welcome message to use Smart Box instead of the old MYSPACE name</li><li>گسترش ترجمه انگلیسی برای داشبورد، ورود، چت هوش مصنوعی، آب‌وهوا، یادداشت‌ها، تقویم و پیام‌های سیستمی</li><li>Expanded English localization across the dashboard, sign-in flow, AI chat, weather, notes, calendar, and system messages</li><li>یکدست‌سازی نام انگلیسی برند به Smart Box و دستیار به Smart Box AI</li><li>Standardized the English brand name as Smart Box and the assistant as Smart Box AI</li><li>تغییر نام برند نمایشی MYSPACE به جعبه هوشمند و نمایش نام بخش هوش مصنوعی به صورت AI در زبان انگلیسی</li><li>Renamed the visible MYSPACE brand to Smart Box and changed the AI section label to AI in English</li><li>تکمیل تغییر نام دستیار گفتگو به هوش مصنوعی MYSPACE در پیام آغازین، برنامه‌ها و متن‌های رابط کاربری</li><li>Completed the MYSPACE AI assistant name update across the greeting, app launcher, and interface text</li><li>رفع تداخل تگ‌های اسکریپت که باعث ازکارافتادن دکمه‌ها و داینامیک آیلند شده بود</li><li>رفع مشکل دامنه دسترسی توابع کمکی و فعال‌سازی دوباره دکمه خاموش/روشن افکت‌ها</li><li>Fixed nested script tags that disabled buttons and Dynamic Island interactions</li><li>Fixed helper-scope access and restored the effects toggle</li><li>تغییر ورود ایمیلی از کد عددی به لینک امن Magic Link</li><li>Switched email sign-in from numeric OTP to secure Magic Link</li><li>اتصال احراز هویت Supabase با کد یک‌بارمصرف ایمیل و Google OAuth، همراه با نشست پایدار</li><li>Supabase authentication using email OTP and Google OAuth with persistent sessions</li><li>بهینه‌سازی چیدمان موبایل و نمایش تمام‌صفحه برنامه‌ها</li><li>نمایش واضح‌تر دکمه‌های بازگشت در سربرگ همه برنامه‌ها</li><li>جلوگیری از بازماندن و روی‌هم‌افتادن چند برنامه</li><li>افزودن دکمه بازگشت واضح به هوش مصنوعی</li><li>بهبود ترجمه انگلیسی بخش‌ها و پیام‌های پویا</li><li>نمایش فهرست تغییرات نسخه در همین قسمت</li><li>۸ تم قابل انتخاب و تنظیم اندازه و نوع فونت</li><li>ذخیره تنظیمات و انتخاب زبان در مرورگر</li><li>افزودن مرکز هوش مصنوعی با لینک رسمی سرویس‌ها و اتصال داخلی Gemini</li><li>افزودن مرکز پشتیبان‌گیری و نمایش شفاف وضعیت Cloud</li><li>افزودن نوار برنامه‌ها و چیدمان پنجره‌ای دسکتاپ در کنار نمایش تمام‌صفحه موبایل</li><li>بهبود نمایش نوار برنامه‌ها و عملکرد میانبرهای دسکتاپ</li><li>بازطراحی آیکون برنامه‌ها با نمادهای خطی مدرن و ظاهر لانچر اندروید</li><li>هماهنگ‌سازی ظاهر کنترل‌ها و بهبود اندازه لمس در موبایل</li><li>حذف DeepSeek و جست‌وجوی وب و بازگرداندن ظاهر سادهٔ چت</li><li>هماهنگ‌سازی پس‌زمینه پنجره‌های هوش مصنوعی با تم روشن و تاریک</li><li>تغییر نام هوش مصنوعی به هوش مصنوعی و اتصال دسترسی چت به نشست Supabase</li><li>نمایش نام پروفایل از ایمیل حساب و حذف میانبرهای مرکز هوش مصنوعی، فضای ابری و فروشگاه</li><li>تغییر نام فضای شخصی به جعبه هوشمند</li><li>Renamed chat to AI, connected chat access to the Supabase session, derived profile name from email, removed AI Hub/Cloud/Store shortcuts, and renamed Personal Space to Smart Box</li></ul><li>نسخه ۲.۱۹: اصلاح و یکدست‌سازی آیکون‌های تنظیمات و آب‌وهوا</li><li>نسخه ۲.۲۰: طراحی مستقل دسکتاپ با داشبورد چندستونه، پنجره‌های قابل جابه‌جایی و تغییر اندازه؛ چیدمان موبایل حفظ شد</li><li>Version 2.19: Refined and unified Settings and Weather icons</li><li>Version 2.20: Added a dedicated desktop workspace with a multi-column dashboard and movable, resizable app windows while preserving the mobile layout</li><small>نسخه ۲.۲۰ — طراحی مستقل دسکتاپ و حفظ تجربه موبایل</small></div>
   </div>
   <div id="settingsStatus" class="status" role="status" aria-live="polite"></div>
  </section>
 </div>
-<div id="dashboardOverlay" class="overlay" hidden>  
-  <div id="overlayBackdrop" class="overlay-backdrop"></div>  
-  <section class="overlay-panel glass" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">  
-    <button id="closeDashboard" class="overlay-close" type="button" aria-label="بستن داشبورد">✕</button>  
-    
-    <div id="loginBox">  
-      <h2 id="dialogTitle">داشبورد</h2>  
-      <p>برای ورود یا ساخت حساب، اطلاعاتت را وارد کن.</p>  
-        
-      <form id="emailForm">
-        <label for="email">ایمیل</label>
-        <input id="email" type="email" autocomplete="email" placeholder="name@example.com" required>
-        <p class="muted">برای ورود یا ساخت حساب، لینک امن ورود به ایمیلت ارسال می‌شود.</p>
-        <button id="signupButton" class="button full" type="submit">ارسال لینک ورود به ایمیل</button>
-        <button id="loginButton" class="button secondary full" type="button">ورود با Google</button>
-        <button id="resetButton" class="button secondary full" type="button" hidden>فراموشی رمز عبور</button>
-      </form>
-      <div id="accountStatus" class="status" role="status" aria-live="polite"></div>  
-    </div>  
-
-    <div id="dashboardBox" hidden>  
-      <h2>داشبورد من</h2>  
-      <div class="dash-grid">  
-        <div class="dash-card dash-profile">  
-          <div class="dash-avatar">👤</div>  
-          <div style="min-width:0">  
-            <div id="dashName" class="dash-value">کاربر</div>  
-            <div id="dashEmail" style="font-size:12px;color:var(--muted);overflow-wrap:anywhere">—</div>  
-            <div id="dashUid" class="dash-id">—</div>  
-          </div>  
-        </div>  
-        <div class="dash-card">  
-          <div class="dash-label">وضعیت ایمیل</div>  
-          <div id="dashVerifiedBadge" class="dash-value">—</div>  
-        </div>  
-        <div class="dash-card">  
-          <div class="dash-label">تاریخ عضویت</div>  
-          <div id="dashCreated" class="dash-value">—</div>  
-        </div>  
-        <div class="dash-card">  
-          <div class="dash-label">آخرین ورود</div>  
-          <div id="dashLastLogin" class="dash-value">—</div>  
-        </div>  
-      </div>  
-      <div class="dash-actions">  
-        <button id="logoutButton" class="button" type="button">خروج از حساب</button>  
-      </div>
-      <div id="adminPanel" class="admin-panel" hidden>
-        <h3>🛡 پنل ادمین</h3>
-        <p>شما با نقش <b>ادمین</b> وارد شده‌اید.</p>
-        <div class="admin-stats">
-          <div class="admin-stat"><b id="adminThreadCount">—</b><span>چت‌های ذخیره‌شده</span></div>
-          <div class="admin-stat"><b id="adminMsgCount">—</b><span>کل پیام‌ها</span></div>
-        </div>
-        <button id="adminClearChats" class="button secondary full" type="button" style="margin-top:10px">پاک‌کردن تاریخچه چت‌های این دستگاه</button>
-        <div id="adminStatus" class="status" role="status"></div>
-      </div>
-      <div id="dashStatus" class="status" role="status" aria-live="polite"></div>  
-    </div>  
-  </section>  
-</div>  
-
 <script type="module">  
 const $ = (id) => document.getElementById(id);  
 const root = document.documentElement;  
@@ -1115,25 +1052,7 @@ if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
   });  
 }  
   
-/* داشبورد */  
-const overlay = $("dashboardOverlay");  
-function openDashboard() {  
-  overlay.hidden = false;  
-  document.body.style.overflow = "hidden";  
-  $("closeDashboard").focus();  
-}  
-function closeDashboard() {  
-  overlay.hidden = true;  
-  document.body.style.overflow = "";  
-  $("menuButton").focus();  
-}  
-$("menuButton").addEventListener("click", openDashboard);  
-$("closeDashboard").addEventListener("click", closeDashboard);  
-$("overlayBackdrop").addEventListener("click", closeDashboard);  
-document.addEventListener("keydown", (event) => {  
-  if (event.key === "Escape" && !overlay.hidden) closeDashboard();  
-});  
-  
+/* بدون حساب کاربری؛ تنظیمات و داده‌ها محلی هستند. */
 /* هوش مصنوعی */
 (()=>{
 const KEY="myspace_ai_threads";
@@ -1186,12 +1105,6 @@ $("aiThreads").addEventListener("click",e=>{const o=e.target.closest("[data-open
  if(d&&!busy){threads=threads.filter(t=>t.id!==d);if(!threads.length)newThread();else{if(active===d)active=threads[0].id;save();render()}}});
 $("aiHistoryToggleV2").addEventListener("click",()=>{const h=$("aiHist"),p=$("aiMemoryPanel"),show=h.hidden;h.hidden=!show;p.hidden=true;$("aiHistoryToggleV2").setAttribute("aria-expanded",String(show));$("aiMemoryToggleV2").setAttribute("aria-expanded","false");if(show)render()});
 $("aiOpen").addEventListener("click",()=>{
-  const user=window.myspaceAuthUser;
-  if(!user){
-    openDashboard();
-    st("برای استفاده از هوش مصنوعی اول وارد حسابت شو.");
-    return;
-  }
   document.querySelectorAll(".app-window").forEach(app=>app.hidden=true);$("aiApp").hidden=false;document.body.classList.add("in-app");render();inp.focus();
 });
 $("aiBack").addEventListener("click",()=>{$("aiApp").hidden=true;document.body.classList.remove("in-app")});
@@ -1231,69 +1144,7 @@ render();
 })();
 </script>
 
-<script type="module">
-import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
-const supabase = createClient("https://zycdvcvxgnmymqygacek.supabase.co","sb_publishable_11J4EwQjg7-vCtKgFmkSmA_AMYL9z27",{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
-const el=(id)=>document.getElementById(id);
-const status=(m)=>{el("accountStatus").textContent=m||"";};
-const isAdmin=(u)=>!!(u&&u.email&&u.email.toLowerCase()==="yeganehali019@gmail.com");
-const fa=(d)=>{try{return d?new Date(d).toLocaleString(document.documentElement.lang==="en"?"en-US":"fa-IR",{dateStyle:"medium",timeStyle:"short"}):"—";}catch{return "—";}};
-function showUser(u){
-  el("loginBox").hidden=!!u;el("dashboardBox").hidden=!u;
-  if(!u){const p=el("adminPanel");if(p)p.hidden=true;const b=el("adminBadge");if(b)b.hidden=true;return;}
-  const name=(u.email||"").split("@")[0]||"کاربر";
-  el("dashName").textContent=isAdmin(u)?name+" (ادمین)":name;
-  el("dashEmail").textContent=u.email||"—";el("dashUid").textContent=u.id||"—";
-  el("dashVerifiedBadge").textContent=u.email_confirmed_at?"تأییدشده":"فعال";
-  el("dashCreated").textContent=fa(u.created_at);el("dashLastLogin").textContent=fa(u.last_sign_in_at);
-  let badge=el("adminBadge");
-  if(isAdmin(u)){
-    if(!badge){badge=document.createElement("span");badge.id="adminBadge";badge.className="admin-badge";badge.textContent="ادمین";el("dashName").appendChild(badge);}
-    badge.hidden=false;const p=el("adminPanel");
-    if(p){p.hidden=false;try{const th=JSON.parse(localStorage.getItem("myspace_ai_threads")||"[]");el("adminThreadCount").textContent=String(th.length);el("adminMsgCount").textContent=String(th.reduce((n,x)=>n+(x.messages||[]).length,0));}catch{el("adminThreadCount").textContent="0";el("adminMsgCount").textContent="0";}}
-  }else{if(badge)badge.hidden=true;const p=el("adminPanel");if(p)p.hidden=true;}
-}
-el("emailForm").addEventListener("submit",async(e)=>{
-  e.preventDefault();
-  const email=(el("email").value||"").trim().toLowerCase();
-  if(!email){status("ایمیل را وارد کن.");return;}
-  const btn=el("signupButton");btn.disabled=true;
-  try{
-    const {error}=await supabase.auth.signInWithOtp({
-      email,
-      options:{
-        shouldCreateUser:true,
-        emailRedirectTo:window.location.origin+window.location.pathname
-      }
-    });
-    if(error)throw error;
-    status("لینک ورود به ایمیلت ارسال شد. صندوق ورودی و پوشه هرزنامه را بررسی کن؛ لینک را روی همین دستگاه باز کن.");
-  }catch(err){
-    status("ارسال لینک انجام نشد: "+(err.message||"تنظیمات ایمیل یا آدرس بازگشت را بررسی کن."));
-  }finally{btn.disabled=false;}
-});
-el("loginButton").addEventListener("click",async()=>{
-  const btn=el("loginButton");btn.disabled=true;
-  try{const {error}=await supabase.auth.signInWithOAuth({provider:"google",options:{redirectTo:window.location.origin+window.location.pathname}});if(error)throw error;}
-  catch(err){status("ورود Google انجام نشد: "+(err.message||"تنظیمات ارائه‌دهنده را بررسی کن."));btn.disabled=false;}
-});
-el("logoutButton").addEventListener("click",async()=>{
-  const {error}=await supabase.auth.signOut();if(error){status("خروج انجام نشد: "+error.message);return;}
-  status("از حساب خارج شدی.");showUser(null);
-});
-function applyMyspaceUser(user){
-  window.myspaceAuthUser=user||null;
-  showUser(user||null);
-  if(user){
-    const email=(user.email||"").trim();
-    const display=(email.split("@")[0]||"کاربر").replace(/[._-]+/g," ").replace(/\b\w/g,c=>c.toUpperCase());
-    const pn=document.getElementById("profileName");if(pn)pn.textContent=display;
-    const foot=document.querySelector(".footer-name");if(foot)foot.textContent=display;
-  }
-}
-supabase.auth.onAuthStateChange((_event,session)=>applyMyspaceUser(session?.user||null));
-supabase.auth.getSession().then(({data})=>applyMyspaceUser(data.session?.user||null));
-</script>
+
 
 <script>
 /* Local helpers for this classic-script block (module variables are not global). */
