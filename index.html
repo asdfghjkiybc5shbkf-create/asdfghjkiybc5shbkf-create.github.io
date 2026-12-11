@@ -1912,8 +1912,8 @@ html[data-theme="light"] #aiApp,html[data-theme="light"] #aiHubApp{box-shadow:0 
  const read=()=>{try{return JSON.parse(localStorage.getItem(storeKey)||"{}")}catch{return {}}};
  const write=data=>{try{localStorage.setItem(storeKey,JSON.stringify(data));$("ccStatus").textContent=words().saved}catch{$("ccStatus").textContent=""}};
  const widgetNodes=()=>[...widgetGrid.querySelectorAll("[data-widget]")];
- const appNodes=()=>[...appGrid.querySelectorAll(".app-tile")].filter(tile=>!tile.hidden||tile.dataset.ccKey);
- const keyFor=tile=>tile.dataset.ccKey||(tile.dataset.ccKey=(tile.querySelector(".app-icon")?.id||tile.querySelector("[data-open-app]")?.dataset.openApp||tile.querySelector("span")?.textContent||"app").trim());
+ const appNodes=()=>[...appGrid.querySelectorAll(".app-tile")].filter(tile=>!tile.hidden||tile.dataset.ccManaged==="1");
+ const keyFor=tile=>{tile.dataset.ccManaged="1";return tile.dataset.ccKey||(tile.dataset.ccKey=(tile.querySelector(".app-icon")?.id||tile.querySelector("[data-open-app]")?.dataset.openApp||tile.querySelector("span")?.textContent||"app").trim())};
  const initialAppKeys=appNodes().map(keyFor);
  const initialWidgetKeys=widgetNodes().map(n=>n.dataset.widget);
  const saveCurrent=()=>{const d=read();d.widgets=d.widgets||{};widgetNodes().forEach(n=>d.widgets[n.dataset.widget]=!n.hidden);d.apps=d.apps||{};appNodes().forEach(n=>d.apps[keyFor(n)]=!n.hidden);d.appOrder=appNodes().filter(n=>!n.hidden).map(keyFor);write(d)};
@@ -1958,7 +1958,7 @@ html[data-theme="light"] #aiApp,html[data-theme="light"] #aiHubApp{box-shadow:0 
  });
  // Persist desktop launcher order after drag-and-drop.
  let dragged=null;
- appGrid.querySelectorAll(".app-tile").forEach(tile=>{tile.draggable=true;keyFor(tile)});
+ appGrid.querySelectorAll(".app-tile:not([hidden])").forEach(tile=>{tile.draggable=true;keyFor(tile)});
  appGrid.addEventListener("dragstart",e=>{
   const tile=e.target.closest(".app-tile");if(!tile||window.innerWidth<900||!window.matchMedia("(pointer:fine)").matches)return;
   dragged=tile;tile.classList.add("cc-dragging");e.dataTransfer.effectAllowed="move";
