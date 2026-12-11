@@ -737,7 +737,7 @@ button,.button,.icon-button,.app-icon,.widget-toggle,.extra-app{ -webkit-tap-hig
   </div>    
 
   <main class="wrap home"><div class="home-hello glass"><div class="eyebrow">SMART BOX</div><h1>سلام <span class="gradient">علی</span> 👋</h1></div><section class="home-widgets glass" aria-label="ویجت‌های صفحه اصلی">
-  <div class="widget-top"><div><div class="eyebrow">SMART BOX DASHBOARD</div><b>نمای کلی روز</b></div><div class="widget-top-actions"><button class="icon-button" id="widgetRefresh" type="button" title="به‌روزرسانی">↻</button><button class="widget-toggle" id="widgetToggle" type="button" aria-expanded="false" aria-controls="widgetContent" title="باز و بسته کردن ویجت‌ها">⌄</button></div></div><div id="widgetContent">
+  <div class="widget-top"><div><div class="eyebrow">SMART BOX DASHBOARD</div><b>نمای کلی روز</b></div><div class="widget-top-actions"><button class="icon-button" id="widgetRefresh" type="button" title="به‌روزرسانی">↻</button><button class="icon-button" id="controlCenterOpen" type="button" title="مرکز کنترل" aria-label="مرکز کنترل">☷</button><button class="widget-toggle" id="widgetToggle" type="button" aria-expanded="false" aria-controls="widgetContent" title="باز و بسته کردن ویجت‌ها">⌄</button></div></div><div id="widgetContent">
   <div class="widget-grid" id="widgetGrid">
     <div class="widget-box" draggable="true" data-widget="clock"><span>🕒 ساعت</span><strong id="widgetClock">--:--</strong><small id="widgetDate">در حال بارگذاری…</small></div>
     <button class="widget-box widget-action" id="widgetWeather" type="button" draggable="true" data-widget="weather"><span>🌤️ آب‌وهوا</span><strong>پیش‌بینی امروز</strong><small>برای مشاهده لمس کن</small></button>
@@ -867,7 +867,7 @@ button,.button,.icon-button,.app-icon,.widget-toggle,.extra-app{ -webkit-tap-hig
    <input id="fontSizeControl" type="range" min="85" max="125" step="5" value="100">
    <label for="fontFamilyControl">نوع فونت</label>
    <select id="fontFamilyControl" class="model-select"><option value="Vazirmatn">وزیرمتن</option><option value="Tahoma">Tahoma</option><option value="Arial">Arial</option><option value="system-ui">System UI</option></select>
-   <div class="updates-box" id="releaseNotes"><b>آخرین به‌روزرسانی‌ها</b><ul><li>رفع عملکرد انتخاب پالت روشن؛ با انتخاب هر پالت، حالت روشن خودکار فعال و رنگ‌ها فوراً اعمال می‌شوند</li><li>Fixed light palette selection; choosing a palette now automatically enables light mode and applies it immediately</li><li>افزودن ۶ پالت روشن مستقل از تم‌های تاریک؛ انتخاب پالت روشن ذخیره می‌شود و با تغییر حالت تاریک/روشن تداخلی ندارد</li><li>Added six light palettes, kept fully separate from dark themes, with persistent selection across light/dark mode changes</li><li>بازطراحی آیکون‌های سربرگ و نوار دسکتاپ با SVGهای یکدست و بهبود ظاهر آیکون‌های برنامه‌ها</li><li>Redesigned header and desktop dock icons with a consistent SVG icon set and refined app icons</li><li>اصلاح نام نمایشی در عنوان تنظیمات و استودیوی تم؛ MYSPACE با جعبه هوشمند جایگزین شد</li><li>Updated the Settings title and Theme Studio label to use Smart Box instead of MYSPACE</li><li>اصلاح پیام آغازین چت؛ نام قدیمی MYSPACE با جعبه هوشمند جایگزین شد</li><li>Fixed the AI chat welcome message to use Smart Box instead of the old MYSPACE name</li><li>گسترش ترجمه انگلیسی برای داشبورد، ورود، چت هوش مصنوعی، آب‌وهوا، یادداشت‌ها، تقویم و پیام‌های سیستمی</li><li>Expanded English localization across the dashboard, sign-in flow, AI chat, weather, notes, calendar, and system messages</li><li>یکدست‌سازی نام انگلیسی برند به Smart Box و دستیار به Smart Box AI</li><li>Standardized the English brand name as Smart Box and the assistant as Smart Box AI</li><li>تغییر نام برند نمایشی MYSPACE به جعبه هوشمند و نمایش نام بخش هوش مصنوعی به صورت AI در زبان انگلیسی</li><li>Renamed the visible MYSPACE brand to Smart Box and changed the AI section label to AI in English</li><li>تکمیل تغییر نام دستیار گفتگو به هوش مصنوعی MYSPACE در پیام آغازین، برنامه‌ها و متن‌های رابط کاربری</li><li>Completed the MYSPACE AI assistant name update across the greeting, app launcher, and interface text</li><li>رفع تداخل تگ‌های اسکریپت که باعث ازکارافتادن دکمه‌ها و داینامیک آیلند شده بود</li><li>رفع مشکل دامنه دسترسی توابع کمکی و فعال‌سازی دوباره دکمه خاموش/روشن افکت‌ها</li><li>Fixed nested script tags that disabled buttons and Dynamic Island interactions</li><li>Fixed helper-scope access and restored the effects toggle</li><li>تغییر ورود ایمیلی از کد عددی به لینک امن Magic Link</li><li>Switched email sign-in from numeric OTP to secure Magic Link</li><li>اتصال احراز هویت Supabase با کد یک‌بارمصرف ایمیل و Google OAuth، همراه با نشست پایدار</li><li>Supabase authentication using email OTP and Google OAuth with persistent sessions</li><li>بهینه‌سازی چیدمان موبایل و نمایش تمام‌صفحه برنامه‌ها</li><li>نمایش واضح‌تر دکمه‌های بازگشت در سربرگ همه برنامه‌ها</li><li>جلوگیری از بازماندن و روی‌هم‌افتادن چند برنامه</li><li>افزودن دکمه بازگشت واضح به هوش مصنوعی</li><li>بهبود ترجمه انگلیسی بخش‌ها و پیام‌های پویا</li><li>نمایش فهرست تغییرات نسخه در همین قسمت</li><li>۸ تم قابل انتخاب و تنظیم اندازه و نوع فونت</li><li>ذخیره تنظیمات و انتخاب زبان در مرورگر</li><li>افزودن مرکز هوش مصنوعی با لینک رسمی سرویس‌ها و اتصال داخلی Gemini</li><li>افزودن مرکز پشتیبان‌گیری و نمایش شفاف وضعیت Cloud</li><li>افزودن نوار برنامه‌ها و چیدمان پنجره‌ای دسکتاپ در کنار نمایش تمام‌صفحه موبایل</li><li>بهبود نمایش نوار برنامه‌ها و عملکرد میانبرهای دسکتاپ</li><li>بازطراحی آیکون برنامه‌ها با نمادهای خطی مدرن و ظاهر لانچر اندروید</li><li>هماهنگ‌سازی ظاهر کنترل‌ها و بهبود اندازه لمس در موبایل</li><li>حذف DeepSeek و جست‌وجوی وب و بازگرداندن ظاهر سادهٔ چت</li><li>هماهنگ‌سازی پس‌زمینه پنجره‌های هوش مصنوعی با تم روشن و تاریک</li><li>تغییر نام هوش مصنوعی به هوش مصنوعی و اتصال دسترسی چت به نشست Supabase</li><li>نمایش نام پروفایل از ایمیل حساب و حذف میانبرهای مرکز هوش مصنوعی، فضای ابری و فروشگاه</li><li>تغییر نام فضای شخصی به جعبه هوشمند</li><li>Renamed chat to AI, connected chat access to the Supabase session, derived profile name from email, removed AI Hub/Cloud/Store shortcuts, and renamed Personal Space to Smart Box</li></ul><li>نسخه ۲.۱۹: اصلاح و یکدست‌سازی آیکون‌های تنظیمات و آب‌وهوا</li><li>نسخه ۲.۲۰: طراحی مستقل دسکتاپ با داشبورد چندستونه، پنجره‌های قابل جابه‌جایی و تغییر اندازه؛ چیدمان موبایل حفظ شد</li><li>Version 2.19: Refined and unified Settings and Weather icons</li><li>Version 2.20: Added a dedicated desktop workspace with a multi-column dashboard and movable, resizable app windows while preserving the mobile layout</li><small>نسخه ۲.۲۰ — طراحی مستقل دسکتاپ و حفظ تجربه موبایل</small></div>
+   <div class="updates-box" id="releaseNotes"><b>آخرین به‌روزرسانی‌ها</b><ul><li>نسخه ۲.۲۱: افزودن مرکز کنترل برای نمایش و پنهان‌کردن ویجت‌ها و برنامه‌ها، مرتب‌سازی آیکون‌های دسکتاپ و ذخیره چیدمان در مرورگر</li><li>Version 2.21: Added Control Center to show or hide widgets and apps, reorder desktop icons, and persist the layout in the browser</li><li>رفع عملکرد انتخاب پالت روشن؛ با انتخاب هر پالت، حالت روشن خودکار فعال و رنگ‌ها فوراً اعمال می‌شوند</li><li>Fixed light palette selection; choosing a palette now automatically enables light mode and applies it immediately</li><li>افزودن ۶ پالت روشن مستقل از تم‌های تاریک؛ انتخاب پالت روشن ذخیره می‌شود و با تغییر حالت تاریک/روشن تداخلی ندارد</li><li>Added six light palettes, kept fully separate from dark themes, with persistent selection across light/dark mode changes</li><li>بازطراحی آیکون‌های سربرگ و نوار دسکتاپ با SVGهای یکدست و بهبود ظاهر آیکون‌های برنامه‌ها</li><li>Redesigned header and desktop dock icons with a consistent SVG icon set and refined app icons</li><li>اصلاح نام نمایشی در عنوان تنظیمات و استودیوی تم؛ MYSPACE با جعبه هوشمند جایگزین شد</li><li>Updated the Settings title and Theme Studio label to use Smart Box instead of MYSPACE</li><li>اصلاح پیام آغازین چت؛ نام قدیمی MYSPACE با جعبه هوشمند جایگزین شد</li><li>Fixed the AI chat welcome message to use Smart Box instead of the old MYSPACE name</li><li>گسترش ترجمه انگلیسی برای داشبورد، ورود، چت هوش مصنوعی، آب‌وهوا، یادداشت‌ها، تقویم و پیام‌های سیستمی</li><li>Expanded English localization across the dashboard, sign-in flow, AI chat, weather, notes, calendar, and system messages</li><li>یکدست‌سازی نام انگلیسی برند به Smart Box و دستیار به Smart Box AI</li><li>Standardized the English brand name as Smart Box and the assistant as Smart Box AI</li><li>تغییر نام برند نمایشی MYSPACE به جعبه هوشمند و نمایش نام بخش هوش مصنوعی به صورت AI در زبان انگلیسی</li><li>Renamed the visible MYSPACE brand to Smart Box and changed the AI section label to AI in English</li><li>تکمیل تغییر نام دستیار گفتگو به هوش مصنوعی MYSPACE در پیام آغازین، برنامه‌ها و متن‌های رابط کاربری</li><li>Completed the MYSPACE AI assistant name update across the greeting, app launcher, and interface text</li><li>رفع تداخل تگ‌های اسکریپت که باعث ازکارافتادن دکمه‌ها و داینامیک آیلند شده بود</li><li>رفع مشکل دامنه دسترسی توابع کمکی و فعال‌سازی دوباره دکمه خاموش/روشن افکت‌ها</li><li>Fixed nested script tags that disabled buttons and Dynamic Island interactions</li><li>Fixed helper-scope access and restored the effects toggle</li><li>تغییر ورود ایمیلی از کد عددی به لینک امن Magic Link</li><li>Switched email sign-in from numeric OTP to secure Magic Link</li><li>اتصال احراز هویت Supabase با کد یک‌بارمصرف ایمیل و Google OAuth، همراه با نشست پایدار</li><li>Supabase authentication using email OTP and Google OAuth with persistent sessions</li><li>بهینه‌سازی چیدمان موبایل و نمایش تمام‌صفحه برنامه‌ها</li><li>نمایش واضح‌تر دکمه‌های بازگشت در سربرگ همه برنامه‌ها</li><li>جلوگیری از بازماندن و روی‌هم‌افتادن چند برنامه</li><li>افزودن دکمه بازگشت واضح به هوش مصنوعی</li><li>بهبود ترجمه انگلیسی بخش‌ها و پیام‌های پویا</li><li>نمایش فهرست تغییرات نسخه در همین قسمت</li><li>۸ تم قابل انتخاب و تنظیم اندازه و نوع فونت</li><li>ذخیره تنظیمات و انتخاب زبان در مرورگر</li><li>افزودن مرکز هوش مصنوعی با لینک رسمی سرویس‌ها و اتصال داخلی Gemini</li><li>افزودن مرکز پشتیبان‌گیری و نمایش شفاف وضعیت Cloud</li><li>افزودن نوار برنامه‌ها و چیدمان پنجره‌ای دسکتاپ در کنار نمایش تمام‌صفحه موبایل</li><li>بهبود نمایش نوار برنامه‌ها و عملکرد میانبرهای دسکتاپ</li><li>بازطراحی آیکون برنامه‌ها با نمادهای خطی مدرن و ظاهر لانچر اندروید</li><li>هماهنگ‌سازی ظاهر کنترل‌ها و بهبود اندازه لمس در موبایل</li><li>حذف DeepSeek و جست‌وجوی وب و بازگرداندن ظاهر سادهٔ چت</li><li>هماهنگ‌سازی پس‌زمینه پنجره‌های هوش مصنوعی با تم روشن و تاریک</li><li>تغییر نام هوش مصنوعی به هوش مصنوعی و اتصال دسترسی چت به نشست Supabase</li><li>نمایش نام پروفایل از ایمیل حساب و حذف میانبرهای مرکز هوش مصنوعی، فضای ابری و فروشگاه</li><li>تغییر نام فضای شخصی به جعبه هوشمند</li><li>Renamed chat to AI, connected chat access to the Supabase session, derived profile name from email, removed AI Hub/Cloud/Store shortcuts, and renamed Personal Space to Smart Box</li></ul><li>نسخه ۲.۱۹: اصلاح و یکدست‌سازی آیکون‌های تنظیمات و آب‌وهوا</li><li>نسخه ۲.۲۰: طراحی مستقل دسکتاپ با داشبورد چندستونه، پنجره‌های قابل جابه‌جایی و تغییر اندازه؛ چیدمان موبایل حفظ شد</li><li>Version 2.19: Refined and unified Settings and Weather icons</li><li>Version 2.20: Added a dedicated desktop workspace with a multi-column dashboard and movable, resizable app windows while preserving the mobile layout</li><small>نسخه ۲.۲۰ — طراحی مستقل دسکتاپ و حفظ تجربه موبایل</small></div>
   </div>
   <div id="settingsStatus" class="status" role="status" aria-live="polite"></div>
  </section>
@@ -1851,6 +1851,131 @@ html[data-theme="light"] #aiApp,html[data-theme="light"] #aiHubApp{box-shadow:0 
   const stop=()=>{active=null};
   document.addEventListener("pointerup",stop);
   document.addEventListener("pointercancel",stop);
+})();
+</script>
+
+
+<style id="smart-box-control-center-v221">
+#controlCenterOpen{font-size:19px}
+#smartBoxControlCenter{position:fixed;inset:0;z-index:150;display:grid;place-items:center;padding:16px}
+#smartBoxControlCenter[hidden]{display:none}
+#smartBoxControlCenter .cc-backdrop{position:absolute;inset:0;background:rgba(2,6,23,.68);backdrop-filter:blur(8px)}
+#smartBoxControlCenter .cc-panel{position:relative;width:min(620px,100%);max-height:min(84dvh,760px);overflow:auto;padding:22px;border:1px solid var(--line);border-radius:26px;background:var(--bg);color:var(--text);box-shadow:0 28px 90px rgba(0,0,0,.45)}
+#smartBoxControlCenter .cc-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+#smartBoxControlCenter .cc-head h2{font-size:21px;margin:0;flex:1}
+#smartBoxControlCenter .cc-close{width:40px;height:40px;border:1px solid var(--line);border-radius:13px;background:var(--panel2);color:var(--text);font-size:20px;cursor:pointer}
+#smartBoxControlCenter .cc-intro{font-size:13px;color:var(--muted);margin:0 0 18px}
+#smartBoxControlCenter .cc-section{padding:14px;margin:12px 0;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+#smartBoxControlCenter .cc-section h3{font-size:15px;margin:0 0 10px}
+#smartBoxControlCenter .cc-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#smartBoxControlCenter .cc-item{display:flex;align-items:center;gap:9px;min-width:0;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);font-size:13px}
+#smartBoxControlCenter .cc-item input{width:18px;height:18px;flex:none;accent-color:var(--purple)}
+#smartBoxControlCenter .cc-actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;margin-top:14px}
+#smartBoxControlCenter .cc-hint{font-size:11px;color:var(--muted);margin:10px 0 0}
+.app-grid .app-tile.cc-dragging{opacity:.35}
+.app-grid .app-tile.cc-drop-target{outline:2px dashed var(--blue);outline-offset:5px;border-radius:16px}
+@media(max-width:480px){#smartBoxControlCenter{padding:9px}#smartBoxControlCenter .cc-panel{padding:16px;border-radius:20px}#smartBoxControlCenter .cc-list{grid-template-columns:1fr}}
+@media(min-width:1200px) and (pointer:fine){.app-grid .app-tile[draggable="true"]{cursor:grab}.app-grid .app-tile[draggable="true"]:active{cursor:grabbing}}
+</style>
+<div id="smartBoxControlCenter" hidden>
+ <div class="cc-backdrop" data-cc-close></div>
+ <section class="cc-panel" role="dialog" aria-modal="true" aria-labelledby="ccTitle">
+  <div class="cc-head"><h2 id="ccTitle">مرکز کنترل</h2><button class="cc-close" type="button" data-cc-close aria-label="بستن">×</button></div>
+  <p class="cc-intro" id="ccIntro">چیدمان صفحه اصلی را مدیریت کن. تغییرات به‌صورت خودکار در همین مرورگر ذخیره می‌شوند.</p>
+  <div class="cc-section"><h3 id="ccWidgetsTitle">نمایش ویجت‌ها</h3><div class="cc-list" id="ccWidgetList"></div></div>
+  <div class="cc-section"><h3 id="ccAppsTitle">نمایش برنامه‌ها</h3><div class="cc-list" id="ccAppList"></div><p class="cc-hint" id="ccAppsHint">برای مرتب‌سازی، آیکون برنامه‌ها را روی دسکتاپ بکش و جابه‌جا کن.</p></div>
+  <div class="cc-actions"><button class="button secondary" type="button" id="ccReset">بازنشانی چیدمان</button><button class="button" type="button" data-cc-close>انجام شد</button></div>
+  <p class="status" id="ccStatus" role="status" aria-live="polite"></p>
+ </section>
+</div>
+<script id="smart-box-control-center-v221">
+(()=> {
+ const root=document.getElementById("smartBoxControlCenter");
+ const open=document.getElementById("controlCenterOpen");
+ const widgetGrid=document.getElementById("widgetGrid");
+ const appGrid=document.querySelector(".app-grid");
+ if(!root||!open||!widgetGrid||!appGrid)return;
+ const $=id=>document.getElementById(id);
+ const storeKey="smartbox-v221-layout";
+ const lang=()=>document.documentElement.lang==="en";
+ const words=()=>lang()?{
+  title:"Control Center",intro:"Manage your home screen. Changes are saved automatically in this browser.",
+  widgets:"Show widgets",apps:"Show apps",hint:"To rearrange apps, drag their icons to a new position on the desktop.",
+  reset:"Reset layout",done:"Done",saved:"Layout saved on this device.",resetDone:"Layout restored.",
+  widgetNames:{clock:"Clock",weather:"Weather",notes:"Notes",events:"Events"}
+ }:{
+  title:"مرکز کنترل",intro:"چیدمان صفحه اصلی را مدیریت کن. تغییرات به‌صورت خودکار در همین مرورگر ذخیره می‌شوند.",
+  widgets:"نمایش ویجت‌ها",apps:"نمایش برنامه‌ها",hint:"برای مرتب‌سازی، آیکون برنامه‌ها را روی دسکتاپ بکش و جابه‌جا کن.",
+  reset:"بازنشانی چیدمان",done:"انجام شد",saved:"چیدمان در همین دستگاه ذخیره شد.",resetDone:"چیدمان به حالت اولیه برگشت.",
+  widgetNames:{clock:"ساعت",weather:"آب‌وهوا",notes:"یادداشت‌ها",events:"رویدادها"}
+ };
+ const read=()=>{try{return JSON.parse(localStorage.getItem(storeKey)||"{}")}catch{return {}}};
+ const write=data=>{try{localStorage.setItem(storeKey,JSON.stringify(data));$("ccStatus").textContent=words().saved}catch{$("ccStatus").textContent=""}};
+ const widgetNodes=()=>[...widgetGrid.querySelectorAll("[data-widget]")];
+ const appNodes=()=>[...appGrid.querySelectorAll(".app-tile")].filter(tile=>!tile.hidden||tile.dataset.ccKey);
+ const keyFor=tile=>tile.dataset.ccKey||(tile.dataset.ccKey=(tile.querySelector(".app-icon")?.id||tile.querySelector("[data-open-app]")?.dataset.openApp||tile.querySelector("span")?.textContent||"app").trim());
+ const initialAppKeys=appNodes().map(keyFor);
+ const initialWidgetKeys=widgetNodes().map(n=>n.dataset.widget);
+ const saveCurrent=()=>{const d=read();d.widgets=d.widgets||{};widgetNodes().forEach(n=>d.widgets[n.dataset.widget]=!n.hidden);d.apps=d.apps||{};appNodes().forEach(n=>d.apps[keyFor(n)]=!n.hidden);d.appOrder=appNodes().filter(n=>!n.hidden).map(keyFor);write(d)};
+ const apply=()=>{
+  const d=read();
+  widgetNodes().forEach(n=>{if(d.widgets&&Object.prototype.hasOwnProperty.call(d.widgets,n.dataset.widget))n.hidden=!d.widgets[n.dataset.widget]});
+  appNodes().forEach(n=>{const k=keyFor(n);if(d.apps&&Object.prototype.hasOwnProperty.call(d.apps,k))n.hidden=!d.apps[k]});
+  if(Array.isArray(d.appOrder)){const map=new Map(appNodes().map(n=>[keyFor(n),n]));d.appOrder.forEach(k=>{const n=map.get(k);if(n)appGrid.appendChild(n)})}
+ };
+ const makeToggle=(list,node,key,label,checked,group)=>{
+  const item=document.createElement("label");item.className="cc-item";
+  const input=document.createElement("input");input.type="checkbox";input.checked=checked;input.addEventListener("change",()=>{
+   node.hidden=!input.checked;const d=read();d[group]=d[group]||{};d[group][key]=input.checked;write(d);
+  });
+  const span=document.createElement("span");span.textContent=label;item.append(input,span);list.appendChild(item);
+ };
+ const build=()=>{
+  const w=words();$("ccTitle").textContent=w.title;$("ccIntro").textContent=w.intro;
+  $("ccWidgetsTitle").textContent=w.widgets;$("ccAppsTitle").textContent=w.apps;
+  $("ccAppsHint").textContent=w.hint;$("ccReset").textContent=w.reset;
+  root.querySelectorAll('[data-cc-close]').forEach(b=>{if(b.tagName==="BUTTON")b.textContent=w.done});
+  $("ccWidgetList").replaceChildren();$("ccAppList").replaceChildren();
+  const d=read();
+  widgetNodes().forEach(n=>makeToggle($("ccWidgetList"),n,n.dataset.widget,w.widgetNames[n.dataset.widget]||n.dataset.widget,d.widgets?.[n.dataset.widget]??!n.hidden,"widgets"));
+  appNodes().filter(n=>!n.hidden||d.apps?.[keyFor(n)]!==false).forEach(n=>{
+   const k=keyFor(n);const label=n.querySelector("span")?.textContent?.trim()||k;
+   makeToggle($("ccAppList"),n,k,label,d.apps?.[k]??!n.hidden,"apps");
+  });
+ };
+ const show=()=>{build();root.hidden=false;document.body.style.overflow="hidden";$("ccStatus").textContent="";root.querySelector(".cc-close")?.focus()};
+ const hide=()=>{root.hidden=true;document.body.style.overflow=""};
+ open.addEventListener("click",show);
+ root.addEventListener("click",e=>{if(e.target.closest("[data-cc-close]"))hide()});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!root.hidden)hide()});
+ $("ccReset").addEventListener("click",()=>{
+  try{localStorage.removeItem(storeKey)}catch{}
+  widgetNodes().forEach(n=>{n.hidden=false});
+  const map=new Map(appNodes().map(n=>[keyFor(n),n]));
+  initialAppKeys.forEach(k=>{const n=map.get(k);if(n){n.hidden=false;appGrid.appendChild(n)}});
+  initialWidgetKeys.forEach(k=>{const n=widgetNodes().find(x=>x.dataset.widget===k);if(n){n.hidden=false;widgetGrid.appendChild(n)}});
+  build();$("ccStatus").textContent=words().resetDone;
+ });
+ // Persist desktop launcher order after drag-and-drop.
+ let dragged=null;
+ appGrid.querySelectorAll(".app-tile").forEach(tile=>{tile.draggable=true;keyFor(tile)});
+ appGrid.addEventListener("dragstart",e=>{
+  const tile=e.target.closest(".app-tile");if(!tile||window.innerWidth<900||!window.matchMedia("(pointer:fine)").matches)return;
+  dragged=tile;tile.classList.add("cc-dragging");e.dataTransfer.effectAllowed="move";
+  try{e.dataTransfer.setData("text/plain",keyFor(tile))}catch{}
+ });
+ appGrid.addEventListener("dragover",e=>{
+  if(!dragged)return;e.preventDefault();const target=e.target.closest(".app-tile");
+  appGrid.querySelectorAll(".cc-drop-target").forEach(n=>n.classList.remove("cc-drop-target"));
+  if(target&&target!==dragged)target.classList.add("cc-drop-target");
+ });
+ appGrid.addEventListener("drop",e=>{
+  if(!dragged)return;e.preventDefault();const target=e.target.closest(".app-tile");
+  if(target&&target!==dragged){const r=target.getBoundingClientRect();const after=e.clientY>r.top+r.height/2;appGrid.insertBefore(dragged,after?target.nextSibling:target);saveCurrent()}
+ });
+ const endDrag=()=>{if(dragged)dragged.classList.remove("cc-dragging");dragged=null;appGrid.querySelectorAll(".cc-drop-target").forEach(n=>n.classList.remove("cc-drop-target"))};
+ appGrid.addEventListener("dragend",endDrag);
+ apply();
 })();
 </script>
 
